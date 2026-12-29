@@ -1,0 +1,7 @@
+Dec 29 10:00:01 host sshd[101]: Failed password for root from 203.0.113.5 port 4000 ssh2
+Dec 29 10:00:05 host sshd[101]: Failed password for root from 203.0.113.5 port 4000 ssh2
+Dec 29 10:00:09 host sshd[101]: Failed password for root from 203.0.113.5 port 4000 ssh2
+Dec 29 10:00:14 host sshd[101]: Failed password for root from 203.0.113.5 port 4000 ssh2
+Dec 29 10:00:20 host sshd[101]: Failed password for root from 203.0.113.5 port 4000 ssh2
+Dec 29 10:00:40 host sshd[102]: Accepted password for root from 203.0.113.5 port 4001 ssh2
+Dec 29 10:05:00 host sshd[103]: Accepted password for dev from 192.0.2.10 port 5000 ssh2
